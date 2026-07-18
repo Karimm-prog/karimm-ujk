@@ -1,0 +1,6 @@
+{
+  "name": "Kampanye Hidup Minim Sampah",
+  "description": "Landing page edukasi gaya hidup minim sampah (zero waste lifestyle) dan kampanye keberlanjutan lingkungan (sustainability).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
